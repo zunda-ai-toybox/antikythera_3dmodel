@@ -3,6 +3,8 @@
 紀元前2世紀ごろのギリシャの天文計算機「アンティキティラ島の機械」（Antikythera Mechanism）の復元を、ブラウザの中で動かせる3Dモデルです。クランクを回すと、69枚の歯車を組み合わせたしくみが動き、太陽・月・5つの惑星の位置、月の満ち欠け、暦、日食と月食の周期を示します。
 
 <!-- 公開ページのURLが決まったら、ここに書く -->
+[解説動画](https://www.youtube.com/watch?v=onhJGiUQwGA)
+[ショート動画](https://www.youtube.com/shorts/kOrudSDdAyQ)
 
 ## できること
 
